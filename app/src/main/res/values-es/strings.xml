@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rastreador de Caminatas</string>
+
+    <string name="nav_tracker">Rastreador</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_account">Cuenta</string>
+
+    <string name="start_walking">INICIAR CAMINATA</string>
+    <string name="mark_stop">MARCAR PARADA</string>
+    <string name="pause">PAUSAR</string>
+    <string name="stop">DETENER</string>
+    <string name="stat_distance">DISTANCIA</string>
+    <string name="stat_steps">PASOS</string>
+    <string name="stat_pace">RITMO</string>
+
+    <string name="review_walk_title">Revisa tu caminata</string>
+    <string name="review_walk_name_label">Nombre de la caminata (ej., Paseo matutino)</string>
+    <string name="review_edit_stops">Editar paradas</string>
+    <string name="review_discard_walk">Descartar caminata</string>
+    <string name="review_save_walk">Guardar caminata</string>
+    <string name="dialog_add_note_title">Añadir nota</string>
+    <string name="dialog_add_note_hint">¿Qué hay de interesante aquí?</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <string name="default_username">Caminante</string>
+    <string name="unknown_email">Correo desconocido</string>
+    <string name="hello_user">¡Hola, %1$s!</string>
+    <string name="cd_profile">Perfil</string>
+    <string name="app_theme">Tema de la aplicación</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="action_logout">CERRAR SESIÓN</string>
+
+    <string name="auth_create_account">Crear cuenta</string>
+    <string name="auth_welcome_back">Bienvenido de nuevo</string>
+    <string name="auth_name_optional">Nombre (Opcional)</string>
+    <string name="auth_email">Correo electrónico</string>
+    <string name="auth_password">Contraseña</string>
+    <string name="auth_action_register">REGISTRARSE</string>
+    <string name="auth_action_login">INICIAR SESIÓN</string>
+    <string name="auth_toggle_to_login">¿Ya tienes una cuenta? Inicia sesión</string>
+    <string name="auth_toggle_to_register">¿No tienes una cuenta? Regístrate</string>
+
+    <string name="history_offline_mode">Modo sin conexión - Viendo caminatas en caché</string>
+    <string name="history_title">Tus caminatas</string>
+    <string name="history_error">Error: %1$s</string>
+    <string name="history_empty">Aún no hay caminatas registradas. ¡Es hora de explorar!</string>
+    <string name="history_stat_distance">Distancia</string>
+    <string name="history_stat_time">Tiempo</string>
+    <string name="history_stat_pace">Ritmo</string>
+    <string name="history_format_distance">%1$.2f km</string>
+    <string name="history_show_route">Ver ruta</string>
+    <string name="cd_delete">Eliminar</string>
+
+    <string name="stat_time_caps">TIEMPO</string>
+    <string name="route_notes_title">Notas y paradas</string>
+    <string name="route_no_stops">No se registraron paradas en esta caminata.</string>
+    <string name="stop_number">Parada %1$d</string>
+    <string name="cd_back">Atrás</string>
+    <string name="marker_stop">Parada</string>
+
+    <string name="alert_empty_walk_title">Caminata descartada</string>
+    <string name="alert_empty_walk_text">No se registró ninguna distancia, por lo que esta caminata fue descartada.</string>
+    <string name="action_ok">Aceptar</string>
+
+    <string name="walk_time_morning">Mañana</string>
+    <string name="walk_time_afternoon">Tarde</string>
+    <string name="walk_time_evening">Noche</string>
+    <string name="walk_time_night">Madrugada</string>
+
+</resources>

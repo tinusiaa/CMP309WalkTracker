@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Walk Tracker</string>
+
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_history">History</string>
+    <string name="nav_account">Account</string>
+
+    <string name="start_walking">START WALKING</string>
+    <string name="mark_stop">MARK A STOP</string>
+    <string name="pause">PAUSE</string>
+    <string name="stop">STOP</string>
+    <string name="stat_distance">DISTANCE</string>
+    <string name="stat_steps">STEPS</string>
+    <string name="stat_pace">PACE</string>
+
+    <string name="review_walk_title">Review Your Walk</string>
+    <string name="review_walk_name_label">Walk Name (e.g., Morning Park Stroll)</string>
+    <string name="review_edit_stops">Edit Stops</string>
+    <string name="review_discard_walk">Discard Walk</string>
+    <string name="review_save_walk">Save Walk</string>
+    <string name="dialog_add_note_title">Add Note</string>
+    <string name="dialog_add_note_hint">What\'s interesting here?</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="default_username">Wanderer</string>
+    <string name="unknown_email">Unknown Email</string>
+    <string name="hello_user">Hello, %1$s!</string>
+    <string name="cd_profile">Profile</string>
+    <string name="app_theme">App Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="action_logout">LOGOUT</string>
+
+    <string name="auth_create_account">Create Account</string>
+    <string name="auth_welcome_back">Welcome Back</string>
+    <string name="auth_name_optional">Name (Optional)</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_action_register">REGISTER</string>
+    <string name="auth_action_login">LOGIN</string>
+    <string name="auth_toggle_to_login">Already have an account? Login</string>
+    <string name="auth_toggle_to_register">Don\'t have an account? Register</string>
+
+    <string name="history_offline_mode">Offline Mode - Viewing Cached Walks</string>
+    <string name="history_title">Your Walks</string>
+    <string name="history_error">Error: %1$s</string>
+    <string name="history_empty">No walks recorded yet. Time to go explore!</string>
+    <string name="history_stat_distance">Distance</string>
+    <string name="history_stat_time">Time</string>
+    <string name="history_stat_pace">Pace</string>
+    <string name="history_format_distance">%1$.2f km</string>
+    <string name="history_show_route">Show Route</string>
+    <string name="cd_delete">Delete</string>
+
+    <string name="stat_time_caps">TIME</string>
+    <string name="route_notes_title">Notes &amp; Stops</string>
+    <string name="route_no_stops">No stops recorded on this walk.</string>
+    <string name="stop_number">Stop %1$d</string>
+    <string name="cd_back">Back</string>
+    <string name="marker_stop">Stop</string>
+
+    <string name="alert_empty_walk_title">Walk Discarded</string>
+    <string name="alert_empty_walk_text">No distance was recorded, so this walk was discarded.</string>
+    <string name="action_ok">OK</string>
+
+    <string name="walk_time_morning">Morning</string>
+    <string name="walk_time_afternoon">Afternoon</string>
+    <string name="walk_time_evening">Evening</string>
+    <string name="walk_time_night">Night</string>
+
+</resources>

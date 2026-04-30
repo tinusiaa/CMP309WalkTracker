@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "270645034583",
+    "project_id": "walktracker-ced7e",
+    "storage_bucket": "walktracker-ced7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270645034583:android:67896180f364130ac06d12",
+        "android_client_info": {
+          "package_name": "com.cmp309.walktracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0gkgS5Bqsi0pVNVegJDhx8089EyE77jw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

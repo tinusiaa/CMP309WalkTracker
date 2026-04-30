@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Трекер Прогулянок</string>
+
+    <string name="nav_tracker">Трекер</string>
+    <string name="nav_history">Історія</string>
+    <string name="nav_account">Акаунт</string>
+
+    <string name="start_walking">ПОЧАТИ ПРОГУЛЯНКУ</string>
+    <string name="mark_stop">ВІДМІТИТИ ЗУПИНКУ</string>
+    <string name="pause">ПАУЗА</string>
+    <string name="stop">СТОП</string>
+    <string name="stat_distance">ВІДСТАНЬ</string>
+    <string name="stat_steps">КРОКИ</string>
+    <string name="stat_pace">ТЕМП</string>
+
+    <string name="review_walk_title">Огляд прогулянки</string>
+    <string name="review_walk_name_label">Назва прогулянки (напр., Ранкова прогулянка парком)</string>
+    <string name="review_edit_stops">Редагувати зупинки</string>
+    <string name="review_discard_walk">Скасувати прогулянку</string>
+    <string name="review_save_walk">Зберегти прогулянку</string>
+    <string name="dialog_add_note_title">Додати нотатку</string>
+    <string name="dialog_add_note_hint">Що тут цікавого?</string>
+    <string name="action_save">Зберегти</string>
+    <string name="action_cancel">Скасувати</string>
+
+    <string name="default_username">Мандрівник</string>
+    <string name="unknown_email">Невідомий email</string>
+    <string name="hello_user">Привіт, %1$s!</string>
+    <string name="cd_profile">Профіль</string>
+    <string name="app_theme">Тема додатку</string>
+    <string name="theme_system">Системна</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="action_logout">ВИЙТИ</string>
+
+    <string name="auth_create_account">Створити акаунт</string>
+    <string name="auth_welcome_back">З поверненням</string>
+    <string name="auth_name_optional">Ім\'я (Необов\'язково)</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Пароль</string>
+    <string name="auth_action_register">ЗАРЕЄСТРУВАТИСЯ</string>
+    <string name="auth_action_login">УВІЙТИ</string>
+    <string name="auth_toggle_to_login">Вже є акаунт? Увійти</string>
+    <string name="auth_toggle_to_register">Немає акаунту? Зареєструватися</string>
+
+    <string name="history_offline_mode">Офлайн-режим - Перегляд збережених прогулянок</string>
+    <string name="history_title">Ваші прогулянки</string>
+    <string name="history_error">Помилка: %1$s</string>
+    <string name="history_empty">Ще немає збережених прогулянок. Час вирушати на дослідження!</string>
+    <string name="history_stat_distance">Відстань</string>
+    <string name="history_stat_time">Час</string>
+    <string name="history_stat_pace">Темп</string>
+    <string name="history_format_distance">%1$.2f км</string>
+    <string name="history_show_route">Показати маршрут</string>
+    <string name="cd_delete">Видалити</string>
+
+    <string name="stat_time_caps">ЧАС</string>
+    <string name="route_notes_title">Нотатки та зупинки</string>
+    <string name="route_no_stops">На цій прогулянці не зафіксовано зупинок.</string>
+    <string name="stop_number">Зупинка %1$d</string>
+    <string name="cd_back">Назад</string>
+    <string name="marker_stop">Зупинка</string>
+
+    <string name="alert_empty_walk_title">Прогулянку скасовано</string>
+    <string name="alert_empty_walk_text">Відстань не зафіксовано, тому цю прогулянку було скасовано.</string>
+    <string name="action_ok">ОК</string>
+
+    <string name="walk_time_morning">Ранок</string>
+    <string name="walk_time_afternoon">День</string>
+    <string name="walk_time_evening">Вечір</string>
+    <string name="walk_time_night">Ніч</string>
+
+</resources>
